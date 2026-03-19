@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Beauty Tips</title>
+</head>
+<body style="font-family: Arial; background:#fff0f5; text-align:center;">
+
+<h1 style="background:#ff69b4; color:white; padding:20px;">
+💄 Beauty Tips Website 💄
+</h1>
+
+<h2>✨ Glowing Skin</h2>
+<p>Roz subah garam paani + nimbu peeyo.</p>
+
+<h2>🌿 Hair Care</h2>
+<p>Coconut oil se massage karo.</p>
+
+<h2>🧴 Face Care</h2>
+<p>Sone se pehle face wash karo.</p>
+
+<button onclick="alert('Stay Beautiful 😍')">
+Click Me
+</button>
+
+</body>
+</html>
